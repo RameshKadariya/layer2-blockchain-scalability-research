@@ -11,7 +11,16 @@ ORCID: [0009-0003-0257-5625](https://orcid.org/0009-0003-0257-5625)
 
 ## Abstract
 
-This research paper presents a comprehensive comparative analysis of Layer 2 blockchain scalability solutions, specifically focusing on Rollups and State Channels. As blockchain technology continues to evolve, scalability remains one of the most critical challenges hindering widespread adoption. This study evaluates the performance, security, and practical applications of these two prominent Layer 2 solutions, providing insights into their respective strengths, limitations, and optimal use cases.
+Abstract
+Blockchain technology faces a persistent scalability limitation that restricts its adoption for large-scale decentralized applications. Layer 1 networks such as Bitcoin and Ethereum can process only a few transactions per second because every node must verify every block, creating latency and high transaction costs. This research evaluates the effectiveness of two major Layer 2 scaling approaches Rollups and State Channels in addressing this challenge. Using a systematic literature review of twenty-nine peer-reviewed studies, the paper analyses their design architectures, performance metrics, and security assumptions. Quantitative assessment is supported by mathematical models, including a throughput ratio
+                   gas cost per transaction 
+
+to measure relative scalability, and a simplified gas-cost model to estimate transaction efficiency. Findings indicate that Rollups can increase throughput by more than two orders of magnitude while preserving Layer 1 security, whereas State Channels achieve instantaneous confirmation for bilateral transactions but suffer from liquidity and routing constraints. The paper concludes that a hybrid architecture combining Rollups for global computation and Channels for micro-transactions provides the most balanced route toward Web-scale blockchain systems.
+
+                 Keywords: Blockchain scalability, Layer 2, State channels, Rollups, Optimistic rollup, 
+                 ZK-rollup, Throughput, Data availability, EIP-484 
+
+
 
 ## Publication Details
 
